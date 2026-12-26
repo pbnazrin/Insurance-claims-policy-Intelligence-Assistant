@@ -42,6 +42,6 @@ dist/
 
 
 #database
-database/*.db
-database/*.sqlite
-database/*.sqlite3
+*.db
+*.sqlite
+*.sqlite3
